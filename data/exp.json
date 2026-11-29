@@ -1,0 +1,32 @@
+{
+"grammar":[
+{"id":"gr01","skill":"tense","q":"She ____ in London since 2015.","o":["has lived","lives","is living","lived"],"a":0,"ex":"since + נקודת זמן בעבר שנמשכת עד היום = Present Perfect (has lived)."},
+{"id":"gr02","skill":"conditional","q":"If I ____ more time, I would learn to play the piano.","o":["had","have","will have","would have"],"a":0,"ex":"If + Past, ... would = תנאי דמיוני בהווה."},
+{"id":"gr03","skill":"passive","q":"The book ____ by millions of people around the world.","o":["has been read","has read","is reading","reads"],"a":0,"ex":"by millions of people = סביל (Passive). הספר נקרא על ידי אנשים."},
+{"id":"gr04","skill":"comparison","q":"He is the ____ student in the class.","o":["tallest","taller","most tall","tall"],"a":0,"ex":"the + -est = הכי. בתואר קצר: tallest ולא most tall."},
+{"id":"gr05","skill":"tense","q":"By the time we arrived, the movie ____.","o":["had already started","has already started","already starts","will start"],"a":0,"ex":"פעולה שקרתה לפני פעולה אחרת בעבר = Past Perfect (had started)."},
+{"id":"gr06","skill":"gerund","q":"I'm looking forward to ____ you.","o":["seeing","see","saw","be seen"],"a":0,"ex":"look forward to + V-ing. ה-to כאן היא מילת יחס."},
+{"id":"gr07","skill":"relative","q":"The man ____ car was stolen called the police.","o":["whose","who","which","whom"],"a":0,"ex":"whose = שלו/שלה. המכונית של האיש."},
+{"id":"gr08","skill":"gerund","q":"She suggested ____ a short break.","o":["taking","to take","take","took"],"a":0,"ex":"suggest + V-ing (suggested taking)."},
+{"id":"gr09","skill":"agreement","q":"There ____ many people at the party last night.","o":["were","was","is","be"],"a":0,"ex":"many people = רבים, last night = עבר, ולכן were."},
+{"id":"gr10","skill":"tense","q":"Look! It ____ outside.","o":["is snowing","snows","snowed","has snow"],"a":0,"ex":"Look! = עכשיו, ולכן Present Progressive."}
+],
+"wordform":[
+{"id":"wf01","base":"happy","q":"She smiled ____ when she heard the news.","a":["happily"],"ex":"מתאר איך חייכה, ולכן תואר פועל: happily."},
+{"id":"wf02","base":"decide","q":"It was a difficult ____ to make.","a":["decision"],"ex":"a difficult ___ = שם עצם: decision."},
+{"id":"wf03","base":"danger","q":"Swimming in this river is very ____.","a":["dangerous"],"ex":"very + שם תואר: dangerous."},
+{"id":"wf04","base":"success","q":"The project was very ____.","a":["successful"],"ex":"שם תואר: successful."},
+{"id":"wf05","base":"improve","q":"There has been a great ____ in her English.","a":["improvement"],"ex":"a great ___ = שם עצם: improvement."},
+{"id":"wf06","base":"possible","q":"It is ____ to finish all this work in one hour; there is far too much.","a":["impossible"],"ex":"יש יותר מדי עבודה, ולכן בלתי אפשרי: impossible."},
+{"id":"wf07","base":"child","q":"He spent his ____ in a small village.","a":["childhood"],"ex":"childhood = ילדות."},
+{"id":"wf08","base":"explain","q":"The teacher gave a clear ____ of the rule.","a":["explanation"],"ex":"שם עצם: explanation (שימי לב לאיות)."},
+{"id":"wf09","base":"care","q":"Be ____ when you cross the road.","a":["careful"],"ex":"Be + שם תואר: careful."},
+{"id":"wf10","base":"agree","q":"After a long discussion, they finally reached an ____.","a":["agreement"],"ex":"an ___ = שם עצם: agreement."}
+],
+"writing":[
+{"id":"wr01","prompt":"Some people think that students should wear school uniforms. Others disagree. What is your opinion? Give reasons and examples."},
+{"id":"wr02","prompt":"Is it better to live in a big city or in a small town? Explain your opinion with reasons and examples."},
+{"id":"wr03","prompt":"Many people spend several hours a day on their phones. Is this a problem? Explain why or why not."},
+{"id":"wr04","prompt":"Should university education be free for everyone? Give reasons for your answer."}
+]
+}
